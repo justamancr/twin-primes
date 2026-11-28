@@ -22,3 +22,5 @@ Repository: https://github.com/justamancr/twin-primes
 ## Licenses
 
 Code: MIT (`LICENSE`). Paper, article and figures: CC BY 4.0 (`LICENSE-CONTENT.md`).
+
+Open work: [BACKLOG.md](BACKLOG.md).
